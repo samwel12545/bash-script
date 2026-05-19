@@ -1,0 +1,17 @@
+#!/bin/bash
+read -p "tell your age" sasa
+
+function age {
+if [ $sasa -lt "10" ]
+then 
+echo "you are ok"
+elif [ $sasa -eq "11" ]
+then 
+echo "you are not okey"
+elif [ $sasa -gt "15" ]
+then
+echo "i am own you "
+fi
+}
+age 
+
