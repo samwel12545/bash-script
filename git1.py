@@ -1,4 +1,4 @@
 samwel=1
 sasa=2
 print(samwel+sasa)
-        لبالابلابلا
+        لبالابلابلاcvbcvbcvbcvb
